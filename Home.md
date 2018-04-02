@@ -1,4 +1,4 @@
-#蓝鲸配置平台，一个面向应用的CMDB
+# 蓝鲸配置平台，一个面向应用的CMDB
 ![](http://mmbiz.qpic.cn/mmbiz_jpg/YMg74A6OEyAzg1qNEY4JnSzBMiaRicvtxAeknLTS15ZXGqehxSgXl6bRRNUKJtpXJa1kvunQt2pr3YCw3rHKeic3Q/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1)
 > 蓝鲸配置平台是一款面向应用的CMDB，在ITIL体系里，CMDB是构建其它流程的基石，在蓝鲸智云体系里亦是如此，它为上层应用提供了各种运维场景的配置服务；它是企业IT管理体系的核心，通过提供配置管理服务，以数据和模型相结合映射应用间的关系，保证数据的准确和一致性；并以整合的思路推进，最终面向应用消费，发挥配置服务的价值。
 
