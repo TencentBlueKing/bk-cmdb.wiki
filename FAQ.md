@@ -1,5 +1,14 @@
 ---
 
+### init_db.sh 执行失败要怎么排查？
+
+**答疑：** 
+> 1. 检查进程数量，ps -ef| grep cmdb | grep -v grep | wc -l， 如果所有的cmdb的进程都在运行，那么进程数量应该是12个；
+> 2. 检查cmdb_adminserver 进程是否存在；
+> 3. 检查cmdb_adminserver 的日志；
+> 4. 检查init.py 做初始化时配置的 zk、redis、mongodb 的地址是否是其真正监听的地址。特别说明：配置的时候即时都是同机部署也不可以指定为 127.0.0.1。
+
+
 ### 是否支持容器部署？
 
 **答疑：** 
