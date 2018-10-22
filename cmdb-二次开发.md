@@ -27,7 +27,7 @@
         1. 使用 git fetch 将 tencent master 更新取回本地
         2. 使用 git checkout -b new_fixed_branch_name  commit id ，产生一个分支
 
-   如果commit id 在github不存，请联系bk助手         
+   如果commit id 在github不存，请联系蓝鲸助手         
   
 
 3.  提交代码
