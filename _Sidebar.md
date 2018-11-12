@@ -10,5 +10,5 @@
 * [规划](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/feature-plan.md)
 ## 版本
 * [说明](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/version-guidline.md)
-## [蓝鲸社区版](https://bk.tencent.com)
+## [蓝鲸社区版](https://github.com/Tencent/bk-cmdb/blob/master/docs/overview/experience.md)
 ## [FAQ](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/faq.md)
