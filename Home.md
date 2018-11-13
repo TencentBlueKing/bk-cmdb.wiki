@@ -1,15 +1,20 @@
 # 蓝鲸配置平台，一个面向应用的CMDB
 ![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/git_cmdb.png) 
+
 ## 导读
+
 > 蓝鲸配置平台是一款面向应用的CMDB，在ITIL体系里，CMDB是构建其它流程的基石，在蓝鲸智云体系里亦是如此，它为上层应用提供了各种运维场景的配置服务；它是企业IT管理体系的核心，通过提供配置管理服务，以数据和模型相结合映射应用间的关系，保证数据的准确和一致性；并以整合的思路推进，最终面向应用消费，发挥配置服务的价值。
 
 ## 功能特性
+
 ![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_feature.png) 
-                                            蓝鲸配置平台功能特性
+                                        蓝鲸配置平台功能特性
 ## 定位
+
 垂直形态的企业IT体系遵循的是从下至上的结构，底层配置服务的可靠性、可塑性和可扩展性，很大程度上决定了上层应用的广度；所以，构建或选择一套完善的配置服务平台对于企业来说很是关键，它必须是能够满足随着企业发展延伸的各种需求场景扩展，反之当企业的IT体系在已经成熟的情况下，再去选择更换底层配置系统就会带来灾难性的变迁工程。
 
 ## 价值
+
 蓝鲸配置平台承载了其上层诸多应用和平台的运维场景配置服务，经历过了数百款腾讯游戏业务的复杂需求场景的考验。
 
 蓝鲸配置平台提供了全新自定义CI管理，用户不仅可以方便地实现内置CI属性的拓展，同时也能够根据不同的企业需求动态新增CI和关联关系。除此之外，新推出的主机数据快照、自动发现、变更事件主动推送等功能增强了CMDB的联动能力，提升配置录入的效率和配置信息的准确性。
@@ -29,7 +34,7 @@
 
 这，才是我们的初心！
 
-![]https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_system.png 
+![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_system.png )
 
                                             CMDB开源体制设计 – 用户参与
 
@@ -38,7 +43,7 @@
 
 ## 欢迎一起交流
 
-![]https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/join_us.png 
+![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/join_us.png )
 
 
 
