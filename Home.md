@@ -37,7 +37,7 @@
 
 ![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_system.png )
 
-                                        CMDB开源体制设计 – 用户参与
+                                       CMDB开源体制设计 – 用户参与
 
 ## 关于开源协议
 蓝鲸智云配置平台采用的是MIT开源协议。MIT是和BSD一样宽范的许可协议，作者只想保留版权，而无任何其他的限制。也就是说，你必须在你的发行版里包含原许可协议的声明，无论你是以二进制发布的还是以源代码发布的。
