@@ -8,6 +8,7 @@
 ## 功能特性
 
 ![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_feature.png) 
+
                                         蓝鲸配置平台功能特性
 ## 定位
 
