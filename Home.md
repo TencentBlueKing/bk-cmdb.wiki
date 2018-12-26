@@ -1,5 +1,5 @@
 
-![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/git_cmdb.png) 
+![](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/img/git_cmdb.png) 
 # 蓝鲸配置平台，一个面向应用的CMDB!
 
 ## 导读
@@ -8,7 +8,7 @@
 
 ## 功能特性
 
-![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_feature.png) 
+![](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/img/cmdb_feature.png) 
 
                                        蓝鲸配置平台功能特性
 ## 定位
@@ -28,7 +28,7 @@
 在真实的业务运营场景中，支持把主机、存储、中间件、网络设备等各类企业IT资源纳入到CMDB的管理中。业务运维人员能够根据实际需要，在CMDB中建设业务资源拓扑、导入资源以及状态管理。通过无缝对接发布变更、监控、故障处理等自动化运维系统，进而实现以CMDB为核心的资源管理和自动化运维。
 
 
-![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_environment.png)  
+![](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/img/cmdb_environment.png)  
 
                                        围绕CMDB的运维自动化构建
 ## 未来
@@ -45,7 +45,7 @@
 
 ## 欢迎一起交流
 
-![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/join_us.png )
+![](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/img/join_us.png )
 
 
 
