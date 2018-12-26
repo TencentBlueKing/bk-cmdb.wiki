@@ -36,7 +36,7 @@
 
 这，才是我们的初心！
 
-![](https://github.com/lampardtang/bk-cmdb/blob/master/docs/wiki/img/cmdb_system.png )
+![](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/img/cmdb_system.png )
 
                                        CMDB开源体制设计 – 用户参与
 
