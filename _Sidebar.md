@@ -1,4 +1,5 @@
 ## 社区
+* [参与蓝鲸开源](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/join-bk-community.md)
 * [参与社区](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/community.md)
 * [Bug提单](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/issue.md)
 * [提需求](https://github.com/Tencent/bk-cmdb/blob/master/docs/wiki/feature.md)
